@@ -1,13 +1,13 @@
 {
-    "version": "0.6.1",
+    "version": "0.7.0",
     "description": "Local-first persistent memory for AI coding agents: one binary over one SQLite database",
     "homepage": "https://github.com/asanabrial/leteo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/asanabrial/leteo/releases/download/v0.6.1/leteo-v0.6.1-x86_64-pc-windows-msvc.zip",
-            "hash": "c0835805b7830149c967fe91deaa17daffe0118ca4c9fa7c0bd6eb2ede8722e8",
-            "extract_dir": "leteo-v0.6.1-x86_64-pc-windows-msvc"
+            "url": "https://github.com/asanabrial/leteo/releases/download/v0.7.0/leteo-v0.7.0-x86_64-pc-windows-msvc.zip",
+            "hash": "fc9477ba42d3dc8b098465cb2cb3735717f8907900ca09a058b1b774aca1fc9e",
+            "extract_dir": "leteo-v0.7.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": "leteo.exe",
